@@ -1,0 +1,13 @@
+Default admin user is auto-created on backend startup if it does not already exist.
+
+Admin credentials:
+Email: admin@hotel.com
+Password: admin123
+
+Access rules:
+- /api/admin/** => ADMIN only
+- /api/bookings/** => authenticated users
+- /api/payments/** => authenticated users
+- /api/hotels/** and /api/rooms/** => public read access
+
+If an older database already exists with a different admin, this seed will not overwrite it.

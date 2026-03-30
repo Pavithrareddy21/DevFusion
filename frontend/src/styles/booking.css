@@ -1,0 +1,278 @@
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 24px;
+  align-items: start;
+}
+
+.booking-form-card,
+.booking-summary-card,
+.booking-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.05);
+}
+
+/* Booking Form */
+.booking-form-card {
+  padding: 28px;
+}
+
+.booking-form-header {
+  margin-bottom: 22px;
+}
+
+.booking-form-header h2 {
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.booking-form-header p {
+  color: #6b7280;
+}
+
+.booking-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.booking-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.booking-form-room-info {
+  grid-column: span 2;
+}
+
+.readonly-box {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  padding: 0 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+  background: #f9fafb;
+  color: #374151;
+}
+
+.booking-form-actions {
+  padding-top: 6px;
+}
+
+/* Booking Summary */
+.booking-summary-card {
+  padding: 24px;
+  position: sticky;
+  top: 96px;
+}
+
+.booking-summary-card h3 {
+  font-size: 1.35rem;
+  color: #111827;
+  margin-bottom: 18px;
+}
+
+.booking-summary-hotel {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.booking-summary-image {
+  width: 92px;
+  height: 92px;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+.booking-summary-hotel h4 {
+  font-size: 1.05rem;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.booking-summary-hotel p,
+.booking-summary-hotel span {
+  color: #6b7280;
+  font-size: 0.92rem;
+}
+
+.booking-summary-details,
+.booking-summary-pricing {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 18px;
+}
+
+.booking-summary-details {
+  border-top: 1px solid #e5e7eb;
+}
+
+.booking-summary-pricing {
+  border-top: 1px solid #e5e7eb;
+  margin-top: 18px;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+}
+
+.summary-row span {
+  color: #6b7280;
+}
+
+.summary-row strong {
+  color: #111827;
+}
+
+.total-row {
+  padding-top: 10px;
+  margin-top: 6px;
+  border-top: 1px dashed #d1d5db;
+}
+
+.total-row span,
+.total-row strong {
+  font-size: 1.08rem;
+  color: #111827;
+}
+
+/* Booking Card */
+.booking-card {
+  padding: 24px;
+}
+
+.booking-card-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.booking-card-title {
+  font-size: 1.35rem;
+  color: #111827;
+  margin-bottom: 6px;
+}
+
+.booking-card-subtitle {
+  color: #6b7280;
+}
+
+.booking-status {
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.status-confirmed {
+  background: #ecfdf5;
+  color: #047857;
+}
+
+.status-pending {
+  background: #fff7ed;
+  color: #c2410c;
+}
+
+.status-cancelled {
+  background: #fef2f2;
+  color: #b91c1c;
+}
+
+.booking-card-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.booking-info-box {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 16px;
+}
+
+.booking-info-box span {
+  display: block;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.booking-info-box strong {
+  color: #111827;
+  font-size: 1rem;
+}
+
+.booking-card-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+  align-items: center;
+  padding-top: 14px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.booking-payment-info {
+  color: #4b5563;
+}
+
+.booking-payment-info strong {
+  color: #111827;
+}
+
+.my-bookings-list {
+  display: grid;
+  gap: 20px;
+}
+
+@media (max-width: 992px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary-card {
+    position: static;
+  }
+
+  .booking-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .booking-form-grid,
+  .booking-card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-form-room-info {
+    grid-column: span 1;
+  }
+
+  .booking-card-top,
+  .booking-card-footer,
+  .summary-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .booking-summary-hotel {
+    align-items: flex-start;
+  }
+}
